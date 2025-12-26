@@ -2,7 +2,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { FinancialItem } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 export async function getFinancialInsight(item: FinancialItem) {
   const prompt = `
